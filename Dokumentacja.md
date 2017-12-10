@@ -10,4 +10,6 @@ Dokumentacja - raport cząstkowy:
 1. Specyfikacja wejścia-wyjścia
 1. Analiza algorytmu
 
+https://www.overleaf.com/12608580dfvymymnqwdd#/48059860/
+
 
